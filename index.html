@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Girlfriend</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Beautiful Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&family=Suwannaphum:wght@400;700&family=Battambang:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for romantic icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Subtle animated background -->
+    <div class="fireflies" id="fireflies"></div>
+
+    <!-- Screen 1: The Intro / Heartbeat -->
+    <div class="screen active" id="screen-intro">
+        <div class="intro-content">
+            <h1 class="elegant-title">A Special Surprise</h1>
+            <h2 class="elegant-subtitle">For the most beautiful girl in the world...</h2>
+
+            <div class="heart-pulse-container" id="start-btn">
+                <div class="heart-pulse">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="pulse-ring"></div>
+            </div>
+
+            <p class="instruction-text">Tap the heart to begin</p>
+        </div>
+    </div>
+
+    <!-- Screen 2: The Envelope & Letter -->
+    <div class="screen" id="screen-envelope">
+        <div class="envelope-scene">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body"></div>
+                <div class="envelope-front"></div>
+                <div class="envelope-stamp"><i class="fas fa-heart"></i></div>
+
+                <div class="letter" id="letter">
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <!-- You can add your actual image path here later -->
+                            <img src="https://images.unsplash.com/photo-1518199266791-5375a83164ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                style="width:100%; height:100%; object-fit:cover;" alt="Favorite Person">
+                        </div>
+                        <p class="polaroid-caption">My Favorite Person</p>
+                    </div>
+
+                    <h2 class="letter-title">Happy Birthday, My Love <i class="fas fa-heart red-heart"></i></h2>
+
+                    <div class="letter-text" id="typewriterText"></div>
+
+                </div>
+            </div>
+            <p class="instruction-text" id="open-text">Tap the envelope to open</p>
+        </div>
+
+        <button class="continue-btn hidden" id="next-btn">
+            Next <i class="fas fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <!-- Screen 3: The Cake -->
+    <div class="screen" id="screen-cake">
+        <div class="sparkles-container" id="sparkles"></div>
+        <h1 class="elegant-title gradient-gold">Make a Wish!</h1>
+
+        <div class="cake-container">
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer top"></div>
+                <div class="layer middle"></div>
+                <div class="layer bottom"></div>
+                <div class="icing"></div>
+                <div class="sprinkles"></div>
+                <div class="drip drip1"></div>
+                <div class="drip drip2"></div>
+                <div class="drip drip3"></div>
+                <div class="drip drip4"></div>
+
+                <div class="candles-group">
+                    <div class="candle left">
+                        <div class="flame"></div>
+                    </div>
+                    <div class="candle center">
+                        <div class="flame"></div>
+                    </div>
+                    <div class="candle right">
+                        <div class="flame"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="instruction-text blow-text">Tap the candles to blow them out</p>
+    </div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
